@@ -1,0 +1,47 @@
+{
+  "competitors": [
+    {
+      "name": "Mercado Libre",
+      "products": [
+        {
+          "query": "parlante torre",
+          "price": 45000.0
+        },
+        {
+          "query": "cafetera expresso",
+          "price": 92000.0
+        },
+        {
+          "query": "auricular bluetooth",
+          "price": 8500.0
+        }
+      ]
+    },
+    {
+      "name": "Fravega",
+      "products": [
+        {
+          "query": "parlante torre",
+          "price": 48500.0
+        },
+        {
+          "query": "smartwatch",
+          "price": 120000.0
+        }
+      ]
+    },
+    {
+      "name": "Musimundo",
+      "products": [
+        {
+          "query": "cafetera expresso",
+          "price": 95000.0
+        },
+        {
+          "query": "silla gamer",
+          "price": 180000.0
+        }
+      ]
+    }
+  ]
+}

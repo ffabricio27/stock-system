@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><title>Test de Carga Big Outlet</title></head>
+<body>
+    <h2>Subir Stock CSV</h2>
+    <form action="/api/products/import" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".csv">
+        <button type="submit">Subir Archivo</button>
+    </form>
+</body>
+</html>
